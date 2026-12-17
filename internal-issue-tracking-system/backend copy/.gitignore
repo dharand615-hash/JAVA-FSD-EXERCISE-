@@ -1,8 +1,0 @@
-target/
-*.log
-.env
-.idea/
-.vscode/
-.DS_Store
-
-*.jar
