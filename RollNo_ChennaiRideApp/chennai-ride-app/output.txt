@@ -1,0 +1,248 @@
+
+08:30  CHENNAI RIDE APP | 4 customers, 9 captains
+
+09:10  01  Egmore to Tambaram | estimates
+Bike | surge 1.1x | trip ETA 52 min | ₹185.93
+Auto | surge 1.1x | trip ETA 66 min | ₹409.98
+Cab Economy | surge 1.1x | trip ETA 45 min | ₹523.74
+Cab Premium | surge 1.1x | trip ETA 45 min | ₹750.67
+
+09:10  02  Cab Economy / Wallet
+RIDE-5001 CUS-1001 Arun | Egmore to Tambaram | [CAP-2005 Priya accepted]
+Wallet debited ₹523.74
+24.00 km / 45 min
+  Base ₹50.00 | distance ₹335.95 | time ₹67.50 | minimum adjustment ₹0.00
+  Before surge ₹453.45 | wait ₹0.00 | surge ₹45.35 | night ₹0.00
+  Trip ₹498.80 | coupon -₹0.00 | previous fees ₹0.00
+  Subtotal ₹498.80 | GST ₹24.94 | TOTAL ₹523.74
+09:10  REQUESTED  Egmore to Tambaram
+09:10  CAPTAIN_ASSIGNED  CAP-2005 Priya ETA 09:11
+09:11  CAPTAIN_ARRIVED  Captain at pickup
+09:11  IN_PROGRESS  OTP verified, due 09:56
+09:56  IN_PROGRESS  Dropped at Tambaram
+09:56  COMPLETED  Paid by WALLET
+Wallet remaining ₹1,476.26
+
+09:56  03  Nearest Auto declines a long trip
+RIDE-5002 CUS-1002 Divya | Egmore to Chennai Airport | [CAP-2003 Selvi declined: trip too long, CAP-2004 Bala accepted]
+UPI ₹237.28 reference 807867200891
+13.13 km / 36 min
+  Base ₹25.00 | distance ₹144.44 | time ₹36.00 | minimum adjustment ₹0.00
+  Before surge ₹205.44 | wait ₹0.00 | surge ₹20.54 | night ₹0.00
+  Trip ₹225.98 | coupon -₹0.00 | previous fees ₹0.00
+  Subtotal ₹225.98 | GST ₹11.30 | TOTAL ₹237.28
+
+10:38  04  Cancel after four minutes and carry fee to next ride
+RIDE-5003 CUS-1003 Kavin | Egmore to Chennai Central | [CAP-2001 Ravi accepted]
+10:38  REQUESTED  Egmore to Chennai Central
+10:38  CAPTAIN_ASSIGNED  CAP-2001 Ravi ETA 10:39
+10:42  CANCELLED  CUSTOMER_CHANGED_PLANS fee ₹20.00
+RIDE-5004 CUS-1003 Kavin | Egmore to Chennai Central | [CAP-2001 Ravi accepted]
+Captain collected ₹52.20 cash
+1.90 km / 5 min
+  Base ₹15.00 | distance ₹9.51 | time ₹2.50 | minimum adjustment ₹0.00
+  Before surge ₹27.01 | wait ₹0.00 | surge ₹2.70 | night ₹0.00
+  Trip ₹29.71 | coupon -₹0.00 | previous fees ₹20.00
+    CUSTOMER_CHANGED_PLANS for CAP-2001 Ravi ₹20.00
+  Subtotal ₹49.71 | GST ₹2.49 | TOTAL ₹52.20
+
+10:48  05  Five-minute no-show and recovery
+RIDE-5005 CUS-1001 Arun | Tambaram to Chromepet | [CAP-2005 Priya accepted]
+10:48  REQUESTED  Tambaram to Chromepet
+10:48  CAPTAIN_ASSIGNED  CAP-2005 Priya ETA 10:49
+10:49  CAPTAIN_ARRIVED  Captain at pickup
+10:54  CANCELLED  CUSTOMER_NO_SHOW fee ₹40.00
+RIDE-5006 CUS-1001 Arun | Tambaram to Chromepet | [CAP-2005 Priya accepted]
+Wallet debited ₹212.93
+5.82 km / 11 min
+  Base ₹50.00 | distance ₹81.49 | time ₹16.50 | minimum adjustment ₹0.00
+  Before surge ₹147.99 | wait ₹0.00 | surge ₹14.80 | night ₹0.00
+  Trip ₹162.79 | coupon -₹0.00 | previous fees ₹40.00
+    CUSTOMER_NO_SHOW for CAP-2005 Priya ₹40.00
+  Subtotal ₹202.79 | GST ₹10.14 | TOTAL ₹212.93
+
+11:06  06  OTP recovery and automatic cancellation
+RIDE-5007 CUS-1003 Kavin | Chennai Central to Egmore | [CAP-2001 Ravi accepted]
+Wrong OTP. Attempts remaining: 2
+Wrong OTP. Attempts remaining: 1
+UPI ₹27.84 reference 828733777940
+1.90 km / 4 min
+  Base ₹15.00 | distance ₹9.51 | time ₹2.00 | minimum adjustment ₹0.00
+  Before surge ₹26.51 | wait ₹0.00 | surge ₹0.00 | night ₹0.00
+  Trip ₹26.51 | coupon -₹0.00 | previous fees ₹0.00
+  Subtotal ₹26.51 | GST ₹1.33 | TOTAL ₹27.84
+RIDE-5008 CUS-1003 Kavin | Egmore to Chennai Central | [CAP-2001 Ravi accepted]
+Wrong OTP. Attempts remaining: 2
+Wrong OTP. Attempts remaining: 1
+Wrong OTP. Attempts remaining: 0
+11:11  REQUESTED  Egmore to Chennai Central
+11:11  CAPTAIN_ASSIGNED  CAP-2001 Ravi ETA 11:12
+11:12  CAPTAIN_ARRIVED  Captain at pickup
+11:12  CAPTAIN_ARRIVED  Incorrect OTP
+11:12  CAPTAIN_ARRIVED  Incorrect OTP
+11:12  CAPTAIN_ARRIVED  Incorrect OTP
+11:12  CANCELLED  OTP_FAILED fee ₹0.00
+
+11:12  07  Redirect, then end a separate ride early
+RIDE-5009 CUS-1002 Divya | Chennai Airport to Tambaram | [CAP-2004 Bala accepted]
+UPI ₹103.41 reference 939255704997
+5.59 km / 12 min
+  Base ₹25.00 | distance ₹61.49 | time ₹12.00 | minimum adjustment ₹0.00
+  Before surge ₹98.49 | wait ₹0.00 | surge ₹0.00 | night ₹0.00
+  Trip ₹98.49 | coupon -₹0.00 | previous fees ₹0.00
+  Subtotal ₹98.49 | GST ₹4.92 | TOTAL ₹103.41
+11:12  REQUESTED  Chennai Airport to Tambaram
+11:12  CAPTAIN_ASSIGNED  CAP-2004 Bala ETA 11:13
+11:13  CAPTAIN_ARRIVED  Captain at pickup
+11:13  IN_PROGRESS  OTP verified, due 11:35
+11:18  IN_PROGRESS  Redirected at Waypoint 11:18 to Chromepet
+11:25  IN_PROGRESS  Dropped at Chromepet
+11:25  COMPLETED  Paid by UPI
+RIDE-5010 CUS-1002 Divya | Chromepet to Tambaram | [CAP-2004 Bala accepted]
+Captain collected ₹52.86 cash
+11:25  REQUESTED  Chromepet to Tambaram
+11:25  CAPTAIN_ASSIGNED  CAP-2004 Bala ETA 11:26
+11:26  CAPTAIN_ARRIVED  Captain at pickup
+11:26  IN_PROGRESS  OTP verified, due 11:38
+11:30  IN_PROGRESS  Ending at Waypoint 11:30
+11:30  IN_PROGRESS  Dropped at Waypoint 11:30
+11:30  COMPLETED  Paid by CASH
+1.94 km / 4 min
+  Base ₹25.00 | distance ₹21.34 | time ₹4.00 | minimum adjustment ₹0.00
+  Before surge ₹50.34 | wait ₹0.00 | surge ₹0.00 | night ₹0.00
+  Trip ₹50.34 | coupon -₹0.00 | previous fees ₹0.00
+  Subtotal ₹50.34 | GST ₹2.52 | TOTAL ₹52.86
+
+18:00  08  Bank outage, booking block and cash retry
+RIDE-5011 CUS-1004 Meena | Chennai Central to Egmore | [CAP-2007 Vijay accepted]
+UPI bank unavailable
+1.90 km / 4 min
+  Base ₹80.00 | distance ₹38.03 | time ₹8.00 | minimum adjustment ₹23.97
+  Before surge ₹150.00 | wait ₹0.00 | surge ₹60.00 | night ₹0.00
+  Trip ₹210.00 | coupon -₹0.00 | previous fees ₹0.00
+  Subtotal ₹210.00 | GST ₹10.50 | TOTAL ₹220.50
+RIDE-5011 CUS-1004 Meena / CAP-2007 Vijay / PAYMENT_PENDING
+Booking refused: Pay outstanding ride RIDE-5011 first
+Captain collected ₹220.50 cash
+18:00  REQUESTED  Chennai Central to Egmore
+18:00  CAPTAIN_ASSIGNED  CAP-2007 Vijay ETA 18:01
+18:01  CAPTAIN_ARRIVED  Captain at pickup
+18:01  IN_PROGRESS  OTP verified, due 18:05
+18:05  IN_PROGRESS  Dropped at Egmore
+18:05  PAYMENT_PENDING  UPI bank unavailable
+18:05  COMPLETED  Paid by CASH
+
+18:05  09  Cash dues threshold
+CAP-2007 Vijay previously owed ₹495.00, now blocked for cash rides (owes ₹547.50)
+[CAP-2008 Nila accepted]
+Captain collected ₹173.25 cash
+1.90 km / 4 min
+  Base ₹80.00 | distance ₹38.03 | time ₹8.00 | minimum adjustment ₹23.97
+  Before surge ₹150.00 | wait ₹0.00 | surge ₹15.00 | night ₹0.00
+  Trip ₹165.00 | coupon -₹0.00 | previous fees ₹0.00
+  Subtotal ₹165.00 | GST ₹8.25 | TOTAL ₹173.25
+
+23:30  10  Night ride / FIRSTRIDE
+RIDE-5013 CUS-1001 Arun | Chromepet to Chennai Airport | [CAP-2005 Priya accepted]
+Wallet debited ₹123.31
+5.43 km / 9 min
+  Base ₹50.00 | distance ₹76.03 | time ₹13.50 | minimum adjustment ₹0.00
+  Before surge ₹139.53 | wait ₹0.00 | surge ₹0.00 | night ₹27.91
+  Trip ₹167.44 | coupon -₹50.00 | previous fees ₹0.00
+  Subtotal ₹117.44 | GST ₹5.87 | TOTAL ₹123.31
+
+23:40  11  Two-way ratings and leaderboard
+RIDE-5001 captain 5 / customer 5
+RIDE-5002 captain 5 / customer 5
+RIDE-5004 captain 4 / customer 5
+RIDE-5006 captain 5 / customer 5
+RIDE-5007 captain 5 / customer 5
+RIDE-5009 captain 5 / customer 5
+RIDE-5010 captain 4 / customer 5
+RIDE-5011 captain 5 / customer 5
+RIDE-5012 captain 4 / customer 5
+RIDE-5013 captain 5 / customer 5
+CAP-2005 Priya | 5.00 (3 ratings) | accepted 100.0%
+CAP-2007 Vijay | 5.00 (1 ratings) | accepted 100.0%
+CAP-2004 Bala | 4.67 (3 ratings) | accepted 100.0%
+CAP-2001 Ravi | 4.50 (2 ratings) | accepted 100.0%
+CAP-2008 Nila | 4.00 (1 ratings) | accepted 100.0%
+CAP-2003 Selvi | 3.40 (5 ratings) | accepted 0.0%
+CAP-2002 Mani | 0.00 (0 ratings) | accepted 0.0%
+CAP-2006 Kumar | 0.00 (0 ratings) | accepted 0.0%
+CAP-2009 Devi | 0.00 (0 ratings) | accepted 0.0%
+Flagged: [CAP-2003 Selvi]
+
+23:40  12  End-of-day report
+CAP-2001 Ravi earned ₹60.98 | dues ₹12.43
+CAP-2002 Mani earned ₹0.00 | dues ₹540.00
+CAP-2003 Selvi earned ₹0.00 | dues ₹0.00
+CAP-2004 Bala earned ₹299.84 | dues ₹12.59
+CAP-2005 Priya earned ₹655.22 | dues ₹0.00
+CAP-2006 Kumar earned ₹0.00 | dues ₹0.00
+CAP-2007 Vijay earned ₹168.00 | dues ₹547.50
+CAP-2008 Nila earned ₹132.00 | dues ₹41.25
+CAP-2009 Devi earned ₹0.00 | dues ₹0.00
+Paid ₹1,727.32 | cash ₹498.81 | digital ₹1,228.51
+Captains ₹1,316.04 | commission ₹329.02 | GST ₹82.26
+Books balanced: YES
+PASS  HALF_UP
+PASS  No negative balance (IllegalArgumentException)
+PASS  Equal amounts
+PASS  Haversine distance
+PASS  Coordinates define equality
+PASS  TN plates only (IllegalArgumentException)
+PASS  Bike minimum
+PASS  Congested peak
+PASS  Example 1 total ₹238.88
+PASS  Example 2 total ₹178.00
+PASS  Example 3 driver ₹115.62 and prior captain ₹20.00
+PASS  Example 3 cash dues ₹62.38
+PASS  Peak hotspot demand
+PASS  Zero supply
+PASS  Surge cap
+PASS  Low wallet (InsufficientWalletBalanceException)
+PASS  Debit atomic
+PASS  Payment is single-use (IllegalStateException)
+PASS  SMS skips start
+PASS  UPI outage
+PASS  Auto capacity (InvalidBookingException)
+PASS  Outside city (OutOfServiceAreaException)
+PASS  Too short (InvalidBookingException)
+PASS  Far pickup (InvalidBookingException)
+PASS  Unknown coupon (InvalidBookingException)
+PASS  Active ride (ActiveRideExistsException)
+PASS  Private OTP (IllegalArgumentException)
+PASS  Immutable history (UnsupportedOperationException)
+PASS  Cash block at ₹540
+PASS  Busy captain (CaptainBusyException)
+PASS  Start before pickup (InvalidRideStatusException)
+PASS  Early arrival (InvalidRideStatusException)
+PASS  Two minutes free
+PASS  Cancelled rating (InvalidRideStatusException)
+PASS  Bad OTP 1 (InvalidOtpException)
+PASS  Bad OTP 2 (InvalidOtpException)
+PASS  Bad OTP 3 (InvalidOtpException)
+PASS  OTP cancellation
+PASS  No cancellation in progress (InvalidRideStatusException)
+PASS  No early drop (InvalidRideStatusException)
+PASS  Only one change (InvalidRideStatusException)
+PASS  Two legs
+PASS  No double payment (InvalidRideStatusException)
+PASS  One rating per side (InvalidRideStatusException)
+PASS  WhatsApp extension
+PASS  Digital ledger balanced
+PASS  No early no-show (InvalidRideStatusException)
+PASS  No-show fee carried
+PASS  Failed payment retains fee
+PASS  Pending payment blocks booking (PaymentPendingException)
+PASS  Retry settles previous captain
+PASS  Coupon spent (InvalidBookingException)
+PASS  No eligible captain (NoCaptainAvailableException)
+PASS  No match cancelled
+PASS  Withdrawn driver excluded
+PASS  Early drop bills partial route
+PASS  End of day balanced
+PASS  Manual dispatch stops at three declines (NoCaptainAvailableException)
+PASS  Three rejections
+59 / 59 passed, 0 failed

@@ -1,0 +1,23 @@
+ApprovalFlow | React + Spring Boot + MongoDB
+
+1. Extract the ZIP. Install Java 21 if needed.
+2. Set up MongoDB and import the two sample files as described in
+   backend/START-HERE.txt, steps 2 and 3. Use a separate demo database.
+   Keep backend/.env private. The frontend needs no database credentials.
+3. Double-click Start-App.bat. Wait until the console says Started
+   ApprovalWorkflowApplication. Keep the window open.
+4. Open http://localhost:8080/ in your browser. Use a demo button to fill
+   the login form after importing the samples. Click Log in.
+   Without sample data, register a new user to try the user dashboard.
+5. Stop the server with Ctrl+C. Swagger is at /swagger-ui/index.html.
+
+The JAR includes the web app. No Node.js or Maven required to run it.
+Use separate browser profiles to test different roles simultaneously.
+Use only local test data. The demo passwords are visible in the UI.
+
+Development
+Open the frontend folder and see README.md for Vite instructions.
+To bundle frontend edits, run npm.cmd run build inside frontend, then
+copy the contents of dist into backend/src/main/resources/static.
+Run mvn clean package inside backend and use the new JAR in target.
+The supplied launcher continues to use the original JAR until replaced.

@@ -1,0 +1,17 @@
+
+target/
+node_modules/
+dist/
+build/
+out/
+.env
+.env.*
+!.env.example
+*.class
+*.log
+*.zip
+.idea/
+.vscode/
+*.iml
+*.pem
+*.key

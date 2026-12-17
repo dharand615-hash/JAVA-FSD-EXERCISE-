@@ -1,0 +1,6 @@
+runtime/
+target/
+.idea/
+.vscode/
+*.log
+.env

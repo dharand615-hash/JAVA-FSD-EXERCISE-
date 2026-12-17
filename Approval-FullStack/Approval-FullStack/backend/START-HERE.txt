@@ -1,0 +1,36 @@
+Approval Workflow API | Windows quick start
+
+1. Extract the whole ZIP. Open this folder in VS Code. In Terminal, run
+   java -version
+   Use Java 21. The included JAR runs without Maven.
+
+2. Choose a database. Use an isolated local or private development database.
+   Local MongoDB users can start their MongoDB server on port 27017.
+   With Docker Desktop, run docker compose up -d instead.
+   Compass alone is a client and needs a running database.
+
+   For Atlas, copy .env.example to .env beside pom.xml. Add the MONGODB_URI
+   line without the leading # and use your own connection string with
+   /approval_flow_db before the question mark. Allow your IP in Atlas.
+   Generate JWT_SECRET using the PowerShell command in .env.example.
+   Keep .env private. Existing environment variables override .env.
+   If you used another project in this terminal, check MONGODB_URI,
+   SPRING_DATA_MONGODB_DATABASE and JWT_SECRET before starting.
+
+3. For the demo logins, use Compass to connect to that same database.
+   Create approval_flow_db with collection users and add collection requests.
+   In each empty collection choose Add Data > Import JSON or CSV.
+   Import sample-data/users.json into users and sample-data/requests.json
+   into requests once. Expect 7 users and 13 requests.
+   The demo passwords and default signing key are for local testing only.
+
+4. Double-click run.bat or run java -jar approval-workflow.jar
+   Wait for Started ApprovalWorkflowApplication. Keep the terminal open.
+   Go to http://localhost:8080/swagger-ui/index.html
+   Run GET /api/auth/csrf then POST /api/auth/login using Try it out.
+   {"email":"asha@approvalflow.test","password":"Password@123"}
+   Run GET /api/requests. Swagger sends the cookies automatically.
+   See README.md for admin and reviewer logins. Stop with Ctrl+C.
+
+5. After changing source code use mvn clean package and run the new JAR
+   from target, or use mvn spring-boot:run. The included JAR is a snapshot.
