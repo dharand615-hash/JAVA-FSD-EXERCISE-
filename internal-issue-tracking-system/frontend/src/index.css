@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #162032;
+  background: #f4f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --brand: #2457d6;
+  --brand-dark: #1944b5;
+  --brand-soft: #eef3ff;
+  --ink: #162032;
+  --ink-secondary: #4c5a71;
+  --muted: #6c7a90;
+  --line: #e4e9f2;
+  --surface: #ffffff;
+  --bg: #f4f6fb;
+
+  --open-fg: #b45309;
+  --open-bg: #fef3c7;
+  --progress-fg: #5b21b6;
+  --progress-bg: #ede9fe;
+  --resolved-fg: #047857;
+  --resolved-bg: #d1fae5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #173d9c;
+  background: #dce7ff;
+}
